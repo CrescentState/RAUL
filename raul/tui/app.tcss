@@ -1,0 +1,38 @@
+Screen { background: $background; color: $text; }
+#topbar { height: 4; padding: 0 2; border-bottom: solid $primary-muted; }
+#brand { width: 23; color: $accent; text-style: bold; padding-top: 1; }
+#services { width: 1fr; content-align: left middle; }
+#retry { width: 10; min-width: 8; margin-top: 1; }
+#workspace { height: 1fr; }
+#conversation { width: 1fr; min-width: 30; }
+#transcript { height: 1fr; padding: 0 2; }
+.message { height: auto; min-height: 2; margin: 1 0; padding: 0 1; border-left: solid $primary-muted; }
+.message .speaker { height: 1; text-style: bold; color: $accent; }
+.message .message-body { height: auto; padding: 0 0 1 0; }
+.message.you { border-left: solid $secondary; }
+.message.you .speaker { color: $text-muted; }
+.message.system, .message.timer { border-left: solid $warning; }
+#activity { height: auto; max-height: 10; margin: 0 1; padding: 0; }
+#activity-log { height: 7; }
+#explorer { width: 40; min-width: 30; padding: 0 1; border-left: solid $primary-muted; }
+.narrow #explorer { width: 1fr; }
+#views { height: 3; }
+#search-row { height: 3; }
+#filter { width: 1fr; }
+#refresh { width: 5; min-width: 5; padding: 0; }
+#coverage { height: auto; max-height: 3; color: $text-muted; padding: 0 1; }
+#items { height: 1fr; min-height: 3; border: none; }
+#selection { height: 3; padding: 0 1; color: $text-muted; }
+#item-actions { height: 3; }
+#primary, #secondary { width: 1fr; min-width: 8; }
+#inspect, #close-all { width: 100%; }
+#compose-area { height: auto; max-height: 10; border-top: solid $primary-muted; padding: 0 2; }
+#task-state { height: 1; color: $accent; }
+#compose-row { height: auto; min-height: 3; }
+#composer { width: 1fr; height: 3; border: solid $primary-muted; }
+#composer.multiline { height: 6; }
+#send { width: 10; margin-left: 1; }
+#input-help { height: 1; color: $text-muted; }
+Button:focus { border: double $accent; }
+Input:focus, TextArea:focus { border: solid $accent; }
+Footer { height: 1; }

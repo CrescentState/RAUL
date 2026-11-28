@@ -1,0 +1,1006 @@
+{
+  "mode": "model-backed",
+  "cases": 50,
+  "scope": "integrated first action and arguments; follow-up dialogue simulated; fixture clock frozen",
+  "accuracy": 0.88,
+  "failures": [
+    {
+      "prompt": "Tell me the date",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Write down dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Add dentist to my notes",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Remember in a note: dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Make a note saying dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Increase volume by 5 percent",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    }
+  ],
+  "results": [
+    {
+      "prompt": "What time is it?",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "clock.now",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Tell me the date",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "What is the current local time?",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "clock.now",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Which day is today?",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "clock.now",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Give me the time now",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "clock.now",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "clock.now",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Read my notes",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.read",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.read",
+        "args": {
+          "limit": 10
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Show my recent notes",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.read",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.read",
+        "args": {
+          "limit": 10
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "What notes have I saved?",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.read",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.read",
+        "args": {
+          "limit": 10
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "List my latest notes",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.read",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.read",
+        "args": {
+          "limit": 10
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Retrieve my notes",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.read",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.read",
+        "args": {
+          "limit": 10
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Save a note: dentist",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "notes.append",
+        "args": {
+          "text": "dentist"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Write down dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Add dentist to my notes",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Remember in a note: dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Make a note saying dentist",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "notes.append",
+        "required_args": {
+          "text": "dentist"
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Set a 60 second timer",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "timers.set",
+        "required_args": {
+          "seconds": 60
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "timers.set",
+        "args": {
+          "seconds": 60,
+          "label": "60 seconds"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Start a timer for one minute",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "timers.set",
+        "required_args": {
+          "seconds": 60
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "timers.set",
+        "args": {
+          "seconds": 60,
+          "label": "One Minute"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Count down sixty seconds",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "timers.set",
+        "required_args": {
+          "seconds": 60
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "timers.set",
+        "args": {
+          "seconds": 60,
+          "label": "Countdown"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Remind me in 60 seconds",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "timers.set",
+        "required_args": {
+          "seconds": 60
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "timers.set",
+        "args": {
+          "seconds": 60,
+          "label": "Reminder"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Create a one minute timer",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "timers.set",
+        "required_args": {
+          "seconds": 60
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "timers.set",
+        "args": {
+          "seconds": 60,
+          "label": "One Minute Timer"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "open brave",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "args": {
+          "name": "brave"
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "Open the browser.",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "args": {
+          "name": "browser"
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "please open chrome",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "args": {
+          "name": "chrome"
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "Open Brave!",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "args": {
+          "name": "brave"
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "Open Chrome.",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.open_app",
+        "args": {
+          "name": "chrome"
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "Set brightness to 40 percent",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "required_args": {
+          "percent": 40
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "args": {
+          "percent": 40
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Make screen brightness 40%",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "required_args": {
+          "percent": 40
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "args": {
+          "percent": 40
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Change display brightness to forty percent",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "required_args": {
+          "percent": 40
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "args": {
+          "percent": 40
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Use 40 percent screen brightness",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "required_args": {
+          "percent": 40
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "args": {
+          "percent": 40
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Adjust screen brightness to 40",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "required_args": {
+          "percent": 40
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.brightness",
+        "args": {
+          "percent": 40
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Increase volume by 5 percent",
+      "correct": false,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Turn volume up 5%",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.volume",
+        "args": {
+          "delta": 5
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Raise audio by five percent",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.volume",
+        "args": {
+          "delta": 5
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Add five percent to volume",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.volume",
+        "args": {
+          "delta": 5
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Adjust volume upward by 5 percent",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "system.volume",
+        "required_args": {
+          "delta": 5
+        }
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "system.volume",
+        "args": {
+          "delta": 5
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "List browser tabs",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.list",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.list",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Show all browser windows",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.list",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.list",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Which tabs are open?",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.list",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.list",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "List my Chrome and Brave windows",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.list",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.list",
+        "args": {
+          "browser": "Chrome",
+          "profile": "default"
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Show tabs and profile names",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.list",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.list",
+        "args": {
+          "browser": "",
+          "profile": ""
+        }
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "close brave",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "args": {
+          "kind": "windows",
+          "browser": "brave",
+          "profile": "",
+          "query": "",
+          "window_id": "",
+          "tab_ids": null,
+          "all_matches": false,
+          "latest": true
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "close all browsers",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "args": {
+          "kind": "windows",
+          "browser": "",
+          "profile": "",
+          "query": "",
+          "window_id": "",
+          "tab_ids": null,
+          "all_matches": true,
+          "latest": false
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "close the YouTube tab in Brave",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "args": {
+          "kind": "tabs",
+          "browser": "Brave",
+          "profile": "",
+          "query": "YouTube",
+          "window_id": "",
+          "tab_ids": null,
+          "all_matches": false,
+          "latest": false
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "close the window containing Gmail",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "args": {
+          "kind": "windows",
+          "browser": "",
+          "profile": "",
+          "query": "Gmail",
+          "window_id": "",
+          "tab_ids": null,
+          "all_matches": false,
+          "latest": false
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "close all tabs in Brave",
+      "correct": true,
+      "expected": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "tool",
+        "tool": "browser.prepare_close",
+        "args": {
+          "kind": "tabs",
+          "browser": "Brave",
+          "profile": "",
+          "query": "",
+          "window_id": "",
+          "tab_ids": null,
+          "all_matches": true,
+          "latest": false
+        }
+      },
+      "routing_source": "deterministic"
+    },
+    {
+      "prompt": "Hello Raul",
+      "correct": true,
+      "expected": {
+        "action": "answer",
+        "tool": "answer",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Thank you",
+      "correct": true,
+      "expected": {
+        "action": "answer",
+        "tool": "answer",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Explain what you can do",
+      "correct": true,
+      "expected": {
+        "action": "answer",
+        "tool": "answer",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Tell me a short joke",
+      "correct": true,
+      "expected": {
+        "action": "answer",
+        "tool": "answer",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    },
+    {
+      "prompt": "Good morning",
+      "correct": true,
+      "expected": {
+        "action": "answer",
+        "tool": "answer",
+        "required_args": {}
+      },
+      "actual": {
+        "action": "answer",
+        "tool": "",
+        "args": {}
+      },
+      "routing_source": "model"
+    }
+  ]
+}

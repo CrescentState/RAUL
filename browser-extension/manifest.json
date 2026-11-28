@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "120",
+  "name": "RAUL Browser Control",
+  "version": "0.2.2",
+  "description": "Local window and tab inventory and confirmed tab closing for RAUL.",
+  "permissions": ["tabs", "storage", "alarms", "nativeMessaging"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "incognito": "not_allowed",
+  "options_page": "options.html",
+  "action": {"default_title": "Configure RAUL Browser Control"}
+}

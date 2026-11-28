@@ -1,0 +1,42 @@
+# RAUL configuration
+
+persona_file = "persona.md"
+
+[owner]
+title = "Sir"
+
+[llm]
+# Loopback-only http endpoint with explicit port; remote hosts are rejected at load.
+base_url = "http://127.0.0.1:8080"
+model_path = "~/models/Qwen3-8B-Q4_K_M.gguf"
+context_size = 8192
+max_tool_iterations = 5
+temperature = 0.3
+timeout_s = 120
+enable_thinking = false
+max_answer_tokens = 400
+
+[paths]
+data_dir = "data"
+notes_dir = "data/notes"
+allowed_dirs = ["data/notes"]
+log_dir = "logs"
+
+[tools.system]
+volume_step = 5
+browser_profile_dir = "data/runtime/brave-raul"
+
+[tools.system.apps]
+browser = "com.brave.Browser.desktop"
+chrome = "google-chrome.desktop"
+editor = "org.gnome.TextEditor.desktop"
+terminal = "org.gnome.Ptyxis.desktop"
+files = "org.gnome.Nautilus.desktop"
+
+[logging]
+level = "INFO"
+json_output = true
+
+[integrations]
+calendar = false
+home_assistant = false
